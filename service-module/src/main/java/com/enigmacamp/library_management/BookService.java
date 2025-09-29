@@ -12,12 +12,12 @@ public class BookService {
         this.bookRepo.create(book);
     }
 
-    public List<Book> FindBook() {
+    public List<Book> findBook() {
         return this.bookRepo.list();
     }
 
     public Book findBookById(int id) {
-        for (Book book : this.FindBook()) {
+        for (Book book : this.findBook()) {
             if(book.getId() == id)
                 return book;
         }
