@@ -18,7 +18,7 @@ public class BookService {
 
     public Book findBookById(int id) {
         for (Book book : this.FindBook()) {
-            if(book.id() == id)
+            if(book.getId() == id)
                 return book;
         }
         return null;
